@@ -1,0 +1,4 @@
+# PARTIAL EXCERPT ONLY — copy the real m5out_l2_assoc4/stats.txt from WSL for the actual submission
+# Command: ./build/X86/gem5.opt --outdir=m5out_l2_assoc4 configs/learning_gem5/part1/two_level.py --l2_assoc=4
+# Exit: tick 57562000, "Hello world!" printed successfully
+# Result identical to baseline in all measured fields (see m5out_baseline_excerpt.txt)

@@ -1,0 +1,10 @@
+# PARTIAL EXCERPT ONLY — copy the real m5out_tlb_16/stats.txt from WSL for the actual submission
+# Command: ./build/X86/gem5.opt --outdir=m5out_tlb_16 configs/learning_gem5/part1/two_level.py --dtb_size=16 --itb_size=16
+# Exit: tick 57562000, "Hello world!" printed successfully
+
+system.cpu.mmu.dtb.rdAccesses                    1129
+system.cpu.mmu.dtb.wrAccesses                     953
+system.cpu.mmu.dtb.rdMisses                        11
+system.cpu.mmu.dtb.wrMisses                         9
+system.cpu.mmu.itb.exAccesses                    8095
+system.cpu.mmu.itb.exMisses                        43

@@ -1,0 +1,16 @@
+# PARTIAL EXCERPT ONLY — copy the real m5out_block_32b/stats.txt from WSL for the actual submission
+# Command: ./build/X86/gem5.opt --outdir=m5out_block_32b configs/learning_gem5/part1/two_level.py --cline_size=32
+# Exit: tick 82320000, "Hello world!" printed successfully
+
+system.cpu.dcache.overallMissRate::cpu.data     0.106731
+system.cpu.dcache.ReadReq.avgMissLatency::cpu.data 110195.121951
+system.cpu.dcache.WriteReq.avgMissLatency::cpu.data 103471.428571
+system.cpu.icache.overallMissRate::cpu.inst     0.048548
+system.cpu.icache.ReadReq.avgMissLatency::cpu.inst 100961.832061
+system.l2cache.overallMissRate::cpu.inst     0.982188
+system.l2cache.overallMissRate::cpu.data            1
+system.l2cache.overallMissRate::total        0.988618
+system.l2cache.ReadExReq.avgMissLatency::cpu.data 98471.428571
+system.l2cache.ReadSharedReq.avgMissLatency::cpu.inst 97321.243523
+system.l2cache.ReadSharedReq.avgMissLatency::cpu.data 105195.121951
+system.l2cache.ReadSharedReq.avgMissLatency::total 98700.854701

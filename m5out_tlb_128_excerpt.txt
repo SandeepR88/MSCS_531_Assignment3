@@ -1,0 +1,4 @@
+# PARTIAL EXCERPT ONLY — copy the real m5out_tlb_128/stats.txt from WSL for the actual submission
+# Command: ./build/X86/gem5.opt --outdir=m5out_tlb_128 configs/learning_gem5/part1/two_level.py --dtb_size=128 --itb_size=128
+# Exit: tick 57562000, "Hello world!" printed successfully
+# Result identical to baseline (64-entry) TLB stats — see m5out_baseline_excerpt.txt

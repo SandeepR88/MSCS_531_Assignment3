@@ -1,0 +1,26 @@
+# PARTIAL EXCERPT ONLY — copy the real m5out_baseline/stats.txt from WSL for the actual submission
+# Command: ./build/X86/gem5.opt --outdir=m5out_baseline configs/learning_gem5/part1/two_level.py
+# Exit: tick 57562000, "Hello world!" printed successfully
+
+simSeconds                                   0.000499
+simTicks                                    57562000
+simInsts                                         6350
+system.cpu.dcache.overallMissRate::cpu.data     0.063942
+system.cpu.dcache.overallMissRate::total     0.063942
+system.cpu.dcache.ReadReq.avgMissLatency::cpu.data       108750
+system.cpu.dcache.WriteReq.avgMissLatency::cpu.data 103584.415584
+system.cpu.icache.overallMissRate::cpu.inst     0.028907
+system.cpu.icache.ReadReq.avgMissLatency::cpu.inst 102051.282051
+system.l2cache.overallMissRate::cpu.inst     0.974359
+system.l2cache.overallMissRate::cpu.data            1
+system.l2cache.overallMissRate::total        0.983651
+system.l2cache.ReadExReq.avgMissLatency::cpu.data 98584.415584
+system.l2cache.ReadSharedReq.avgMissLatency::cpu.inst 99043.859649
+system.l2cache.ReadSharedReq.avgMissLatency::cpu.data       103750
+system.l2cache.ReadSharedReq.avgMissLatency::total 99971.830986
+system.cpu.mmu.dtb.rdAccesses                    1129
+system.cpu.mmu.dtb.wrAccesses                     953
+system.cpu.mmu.dtb.rdMisses                        11
+system.cpu.mmu.dtb.wrMisses                         9
+system.cpu.mmu.itb.exAccesses                    8095
+system.cpu.mmu.itb.exMisses                        37
